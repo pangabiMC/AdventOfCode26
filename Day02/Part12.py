@@ -1,6 +1,6 @@
 import numpy as np
 from pathlib import Path
-with open(Path(__file__).resolve().parent.joinpath("input")) as file:
+with open(Path(__file__).resolve().parent.joinpath("inputtest")) as file:
     instructions = np.array([x for x in file.read()])
 
 waypoints = list("roygbv")
