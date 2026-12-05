@@ -1,5 +1,5 @@
 # Naive simple O(horrible) solution
-# #nofuss #letsseeday2 #loweffort #ifworkswhybother
+# #nofuss #LetsSeePart2 #loweffort #itWorksOk
 import numpy as np
 from pathlib import Path
 with open(Path(__file__).resolve().parent.joinpath("input")) as file:
